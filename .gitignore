@@ -1,7 +1,5 @@
-@"
 .env
 .venv/
 .vscode/
 .ipynb_checkpoints/
 __pycache__/
-"@ | Set-Content -Encoding UTF8 .gitignore
